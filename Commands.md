@@ -4,6 +4,12 @@ The clouder command `bin/clouder` allows you to create word clouds on the comman
 
 # Building a cloud
 
+If the output of the following command is not redirected to a file with the `--save-to-file` option, the image is output directly on the screen which makes it easy to pipe it into the Image Magick `display` command.
+
+```bash
+bin/clouder cloud:from-file ... | display
+```
+
 ## From words in a text file
 
 ```bash
