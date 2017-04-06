@@ -24,17 +24,19 @@ bin/clouder cloud:from-url https://en.wikipedia.org/wiki/Tag_cloud \
 
 ```bash
 bin/clouder cloud:from-url https://en.wikipedia.org/wiki/Tag_cloud \
-    --width=500 \
-    --height=300 \
-    --font=TheThreeStoogesFont.ttf \
-    --vertical-probability=75 \
-    --placer=circular \
-    --background-color=#ABCDEF \
-    --min-font-size=8 \
-    --max-font-size=36 \
-    --sort-by=angle \
+    --width=800 \
+    --height=200 \
+    --font=Airmole_Antique.ttf \
+    --vertical-probability=25 \
+    --placer=linear-h \
+    --background-color=#ffffff \
+    --min-font-size=10 \
+    --max-font-size=100 \
+    --font-size-boost=dim \
+    --sort-by=count \
     --sort-order=desc \
-    --palette="Facebook" 
+    --palette="Beautyful Blues"
+    --precise
 ```
 
 # Example 3
