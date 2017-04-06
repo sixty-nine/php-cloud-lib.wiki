@@ -25,7 +25,7 @@ CON: The bounding box of a word is not very precise with words having letter hit
 
 ### The precise mask
 
-The precise mask does not store the bounding box of the whole word but a bounding box per letter of the word.
+The precise mask does not store the bounding box of the whole word but a bounding box per letter.
 
 PRO: It is much more precise with words having letter hitting the cap line or the descent line.
 
