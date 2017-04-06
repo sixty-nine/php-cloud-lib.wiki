@@ -20,6 +20,7 @@ This mask will simply store the bounding boxes of the words.
 To check if a position is free, all the stored boxes are checked for collision.
 
 PRO: It is relatively fast because the number of boxes to stores remains relatively low.
+
 CON: The bounding box of a word is not very precise with words having letter hitting the cap line or the descent line.
 
 ### The precise mask
@@ -27,4 +28,5 @@ CON: The bounding box of a word is not very precise with words having letter hit
 The precise mask does not store the bound box of the whole word but a bounding box per letter of the word.
 
 PRO: It is much more precise with words having letter hitting the cap line or the descent line.
+
 CON: It stores many more boxes than the simple mask, thus it takes more time to check for collisions.
