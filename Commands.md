@@ -41,6 +41,7 @@ bin/clouder cloud:from-file <path>
       --fonts-path[=FONTS-PATH]                      # Optional path to the fonts, if omitted, defaults to <base>/fonts
       --render-usher                                 # Enable the rendering of the words usher
       --render-boxes                                 # Enable the rendering of the words bounding boxes
+      --render-mask                                  # Enable the rendering of the usher mask
       --precise                                      # Enable the precise mask
 ```
 
@@ -75,6 +76,7 @@ bin/clouder cloud:from-url <url>
       --fonts-path[=FONTS-PATH]                      # Optional path to the fonts, if omitted, defaults to <base>/fonts
       --render-usher                                 # Enable the rendering of the words usher
       --render-boxes                                 # Enable the rendering of the words bounding boxes
+      --render-mask                                  # Enable the rendering of the usher mask
       --precise                                      # Enable the precise mask
 ```
 
