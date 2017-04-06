@@ -8,7 +8,7 @@ When it tries to place a word it will:
  * Ask a Placer for a position to try
  * Ask the Mask to check if this position free 
  * If it is then the place is found, add the word to the mask
- * Otherwise ask for a new place to try a continue
+ * Otherwise ask for a new place to try, and continue
 
 ## About the Mask
 
