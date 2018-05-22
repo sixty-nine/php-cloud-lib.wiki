@@ -6,7 +6,7 @@ composer require sixty-nine/php-cloud-lib dev-master
 
 # Setup
 
-The library does not come with any TTF font provided.
+The library does not come with any TTF/OTF font provided.
 
 To generate words clouds you need at least one font installed.
 
